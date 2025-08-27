@@ -8,9 +8,7 @@
 # Authors:
 #   Natalie Volanto and Isabella Socci
 #
-#   Prof. Joe Hummel (initial template)
-#   Northwestern University
-#   CS 310
+
 #
 
 import requests
